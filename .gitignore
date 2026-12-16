@@ -192,6 +192,9 @@ uploadFile
 videoFile
 
 /uploader/bilibili_uploader/qrcode.png
+/qrcode.png
+cookies/*login_qrcode*.png
+
 
 # 本地个人使用的浏览器自动化开发 Skill，不随开源仓库发布
 /skills/browser-automation-dev/

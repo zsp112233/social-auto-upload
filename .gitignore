@@ -192,6 +192,11 @@ uploadFile
 videoFile
 
 /uploader/bilibili_uploader/qrcode.png
+/qrcode.png
+cookies/*login_qrcode*.png
+
+# 猫咪 vlog 成片只留在本机，占位说明在 publish/*.placeholder.txt
+/publish/*.mp4
 
 # 本地个人使用的浏览器自动化开发 Skill，不随开源仓库发布
 /skills/browser-automation-dev/

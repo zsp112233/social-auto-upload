@@ -1,0 +1,86 @@
+# 猫咪 vlog 发布文案
+#
+# 标题按发布任务里的原文。仓库和已连接的文档里没有另外一份文案包，
+# 正文和标签按这两集的画面写成可直接粘贴的短文案。要改口吻，只改本文件，
+# 再同步 publish/README.md 里的命令。
+#
+# account 只是本机 Cookie 文件名里的别名，不是平台账号，也不是密码。
+# 不要在这里写账号、密码、验证码或 Cookie。
+
+account: cat-vlog
+
+video:
+  duration_seconds: 30
+  width: 720
+  height: 1280
+
+# B站「生活 · 日常」。sau bilibili upload-video 的 --tid 用这个数字。
+bilibili_partition:
+  name: 生活·日常
+  tid: 21
+
+# 发布页上的 AI 声明。各平台按钮文案不一样，命令和手点都用平台自己的原文。
+declarations:
+  douyin: 内容由AI生成
+  xiaohongshu: 笔记含AI合成内容
+  tencent: 含AI生成内容
+  bilibili: 含有AI生成内容
+
+episodes:
+  ep1:
+    file: publish/ep1-onsen-30s.mp4
+    placeholder: publish/ep1-onsen-30s.mp4.placeholder.txt
+    scene: 雪天泡温泉
+    when: 第一天
+    body: |-
+      窗外在下雪，温泉是热的。两只橘猫并排泡着，偶尔动一下耳朵，其余时间都在发呆。
+      画面由 AI 生成。
+    tags:
+      - 橘猫
+      - 猫咪日常
+      - 雪天
+      - 温泉
+      - 治愈
+      - 猫咪vlog
+    platforms:
+      douyin:
+        title: 两只橘猫雪天泡温泉，太治愈了
+      xiaohongshu:
+        title: 雪天泡温泉的两只橘猫
+        publish: manual
+      tencent:
+        title: 雪天泡温泉，猫都羡慕了
+        short_title: 雪天泡温泉，猫都羡慕了
+        # 上传器会去掉中文逗号，短标题框里实际填入：雪天泡温泉猫都羡慕了（10 字，落在 7～15）
+      bilibili:
+        title: 雪天泡温泉，两只橘猫的治愈日常
+        tid: 21
+
+  ep2:
+    file: publish/ep2-ramen-30s.mp4
+    placeholder: publish/ep2-ramen-30s.mp4.placeholder.txt
+    scene: 深夜拉面馆
+    when: 第二天
+    body: |-
+      泡完温泉，两只橘猫坐进深夜的拉面馆。汤还在冒热气，它们吃得很慢。
+      画面由 AI 生成。
+    tags:
+      - 橘猫
+      - 猫咪日常
+      - 拉面
+      - 深夜食堂
+      - 治愈
+      - 猫咪vlog
+    platforms:
+      douyin:
+        title: 泡完温泉去吃拉面，猫生赢家
+      xiaohongshu:
+        title: 深夜拉面馆的橘猫兄弟
+        publish: manual
+      tencent:
+        title: 深夜拉面，猫也懂享受
+        short_title: 深夜拉面，猫也懂享受
+        # 上传器会去掉中文逗号，短标题框里实际填入：深夜拉面猫也懂享受（9 字，落在 7～15）
+      bilibili:
+        title: 深夜拉面馆，泡完温泉吃碗热面
+        tid: 21
